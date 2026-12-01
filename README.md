@@ -1,5 +1,9 @@
 # To-Do List Application
 
+## Internship Details
+
+**Intern ID:** CITS9940
+
 ## 1. Project Overview
 
 The **To-Do List Application** is a Python-based graphical application developed using Tkinter.
